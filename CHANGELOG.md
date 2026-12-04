@@ -11,6 +11,12 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ------------------------
 
+## [0.8.0] - 2026-10-23
+### Changed
+- support patch 2.5
+
+------------------------
+
 ## [0.7.1] - 2025-09-23
 ### Added
 - game launch parameters for developers to test with a local server without TLS
@@ -104,7 +110,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - AsyncHttpClient to asynchronously send HTTP requests (callback mode).
 
 <!-- Table of releases -->
-[Unreleased]: https://github.com/rayshader/cp2077-red-httpclient/compare/v0.7.1...HEAD
+[Unreleased]: https://github.com/rayshader/cp2077-red-httpclient/compare/v0.8.0...HEAD
+[0.8.0]: https://github.com/rayshader/cp2077-red-httpclient/compare/v0.7.1...v0.8.0
 [0.7.1]: https://github.com/rayshader/cp2077-red-httpclient/compare/v0.7.0...v0.7.1
 [0.7.0]: https://github.com/rayshader/cp2077-red-httpclient/compare/v0.6.1...v0.7.0
 [0.6.1]: https://github.com/rayshader/cp2077-red-httpclient/compare/v0.6.0...v0.6.1
