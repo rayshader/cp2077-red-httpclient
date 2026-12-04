@@ -16,7 +16,7 @@ CET.
 ## Installation
 1. Install requirements:
   - [RED4ext] v1.31.0+
-  - [RedData] v0.11.0+ (only required for Json data)
+  - [RedData] v0.11.0+ (only required for JSON data)
   - [RedFileSystem] v0.16.0+ (recommended)
 2. Extract the [latest archive] into the Cyberpunk 2077 directory.
 
@@ -315,7 +315,6 @@ release.
 [Redscript]: https://github.com/jac3km4/redscript
 [Cyber Engine Tweaks]: https://github.com/maximegmd/CyberEngineTweaks
 [latest archive]: https://github.com/rayshader/cp2077-red-httpclient/releases/latest
-[Codeware]: https://github.com/psiberx/cp2077-codeware/wiki#lifecycle
 [RedData]: https://github.com/rayshader/cp2077-red-data
 [RedFileSystem]: https://github.com/rayshader/cp2077-red-filesystem
 [examples/]: https://github.com/rayshader/cp2077-red-httpclient/tree/master/examples
