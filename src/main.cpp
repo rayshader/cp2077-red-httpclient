@@ -27,7 +27,7 @@ RED4EXT_C_EXPORT void RED4EXT_CALL Query(RED4ext::v1::PluginInfo* p_info) {
   p_info->name = L"RedHttpClient";
   p_info->author = L"Rayshader";
   p_info->version = RED4EXT_V1_SEMVER(VERSION_MAJOR, VERSION_MINOR, VERSION_PATCH);
-  p_info->runtime = RED4EXT_V1_RUNTIME_VERSION_INDEPENDENT;
+  p_info->runtime = RED4EXT_V1_RUNTIME_VERSION_LATEST;
   p_info->sdk = RED4EXT_V1_SDK_VERSION_1_0_0_COMPAT_0_5_0;
 }
 
